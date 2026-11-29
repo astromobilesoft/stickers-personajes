@@ -2,6 +2,72 @@
    "android_play_store_link":"https://play.google.com/store/apps/details?id=com.astromobile.stickers.personajes",
    "ios_app_store_link":"",
    "sticker_packs":[
+      {
+         "identifier":"mate",
+         "name":"Mate 1",
+         "animated_sticker_pack":false,
+         "stickers":"28"
+      },
+      {
+         "identifier":"mate2",
+         "name":"Mate 2",
+         "animated_sticker_pack":false,
+         "stickers":"26"
+      },
+      {
+         "identifier":"mate3",
+         "name":"Mates 3",
+         "animated_sticker_pack":false,
+         "stickers":"20"
+      },
+      {
+         "identifier":"matea1",
+         "name":"Mate Animados (1)",
+         "animated_sticker_pack":true,
+         "stickers":"12"
+      },
+      {
+         "identifier":"matea2",
+         "name":"Mate Animados (2)",
+         "animated_sticker_pack":true,
+         "stickers":"12"
+      },
+      {
+         "identifier":"matea3",
+         "name":"Mate Animados (3)",
+         "animated_sticker_pack":true,
+         "stickers":"12"
+      },
+      {
+         "identifier":"matea4",
+         "name":"Mate Animados (4)",
+         "animated_sticker_pack":true,
+         "stickers":"12"
+      },
+      {
+         "identifier":"matea5",
+         "name":"Mate Animados (5)",
+         "animated_sticker_pack":true,
+         "stickers":"12"
+      },
+      {
+         "identifier":"matea6",
+         "name":"Mate Animados (6)",
+         "animated_sticker_pack":true,
+         "stickers":"12"
+      },
+      {
+         "identifier":"matea7",
+         "name":"Mate Animados (7)",
+         "animated_sticker_pack":true,
+         "stickers":"12"
+      },
+      {
+         "identifier":"matea8",
+         "name":"Mate Animados (8)",
+         "animated_sticker_pack":true,
+         "stickers":"16"
+      },      
        {
          "identifier":"2026bocajuniors4",
          "name":"Boca Juniors(4)",
