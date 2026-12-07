@@ -9,6 +9,12 @@
          "stickers":"17"
       },
       {
+         "identifier":"8diciembre",
+         "name":"Día de la Virgen",
+         "animated_sticker_pack":false,
+         "stickers":"10"
+      },
+      {
          "identifier":"2026bocajuniors5",
          "name":"Boca vs Platense",
          "animated_sticker_pack":false,
@@ -1820,12 +1826,6 @@
          "name":"Comida Navidad",
          "animated_sticker_pack":false,
          "stickers":"30"
-      },
-      {
-         "identifier":"8diciembre",
-         "name":"Día de la Virgen",
-         "animated_sticker_pack":false,
-         "stickers":"10"
       },
       {
          "identifier":"6diciembre",
