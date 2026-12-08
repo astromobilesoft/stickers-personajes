@@ -15,6 +15,12 @@
          "stickers":"10"
       },
       {
+         "identifier":"christmastree",
+         "name":"Arbol de Navidad",
+         "animated_sticker_pack":true,
+         "stickers":"12"
+      },      
+      {
          "identifier":"2026bocajuniors5",
          "name":"Boca vs Platense",
          "animated_sticker_pack":false,
@@ -2874,12 +2880,6 @@
       {
          "identifier":"saludospapanoel",
          "name":"Saludos Papá Noel",
-         "animated_sticker_pack":true,
-         "stickers":"12"
-      },
-      {
-         "identifier":"christmastree",
-         "name":"Arbol de Navidad",
          "animated_sticker_pack":true,
          "stickers":"12"
       },
