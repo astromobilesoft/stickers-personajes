@@ -3,6 +3,27 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "identifier":"buenasnochesas1",
+         "name":"Buenas Noches",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6"
+      },
+      {
+         "identifier":"buendiasa1",
+         "name":"Buenos Días",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"8"
+      },
+      {
+         "identifier":"simpsonsas1",
+         "name":"Los Simpson",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6"
+      },
+      {
          "identifier":"clausura2026sa1",
          "name":"River Campeón (5)",
          "animated_sticker_pack":true,
