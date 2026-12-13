@@ -1,0 +1,27 @@
+{
+   "android_play_store_link":"https://play.google.com/store/apps/details?id=com.astromobile.stickers.personajes",
+   "ios_app_store_link":"",
+   "sticker_packs":[
+      {
+         "identifier":"clausura2026sa1",
+         "name":"River Campeón (5)",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"5"
+      },    
+      {
+         "identifier":"banderaas1",
+         "name":"Bandera Argentina",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"5"
+      },
+      {
+         "identifier":"felizcumplesa1",
+         "name":"Feliz Cumpleaños",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6"
+      }
+   ]
+}
