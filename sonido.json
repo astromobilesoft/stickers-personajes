@@ -3,6 +3,20 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "identifier":"gatosas1",
+         "name":"Gatitos",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6"
+      },
+      {
+         "identifier":"perrosas1",
+         "name":"Perritos",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6"
+      },
+      {
          "identifier":"buenasnochesas1",
          "name":"Buenas Noches",
          "animated_sticker_pack":true,
