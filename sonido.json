@@ -3,6 +3,13 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "identifier":"amoras1",
+         "name":"Amor (1)",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6"
+      },        
+      {
          "identifier":"risasas1",
          "name":"Risas",
          "animated_sticker_pack":true,
