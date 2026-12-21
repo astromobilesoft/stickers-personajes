@@ -2,6 +2,19 @@
    "android_play_store_link":"https://play.google.com/store/apps/details?id=com.astromobile.stickers.personajes",
    "ios_app_store_link":"",
    "sticker_packs":[
+       {
+         "identifier":"tevezas1",
+         "name":"Carlos Tevéz",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6"
+      },
+      {
+         "identifier":"tevez1",
+         "name":"Carlos Tevéz(2)",
+         "animated_sticker_pack":false,
+         "stickers":"10"
+      },
       {
          "identifier":"trofeocampeones2026w1",
          "name":"Trofeo Campeones 2026 (2)",
