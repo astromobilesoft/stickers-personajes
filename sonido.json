@@ -2,6 +2,27 @@
    "android_play_store_link":"https://play.google.com/store/apps/details?id=com.astromobile.stickers.personajes",
    "ios_app_store_link":"",
    "sticker_packs":[
+       {
+         "identifier":"navidadas3",
+         "name":"Navidad (3)",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"8"
+      },
+      {
+         "identifier":"navidadas2",
+         "name":"Navidad (2)",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"5"
+      },
+      {
+         "identifier":"navidadas1",
+         "name":"Navidad",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6"
+      },
       {
          "identifier":"tevezas1",
          "name":"Carlos Tevéz",
